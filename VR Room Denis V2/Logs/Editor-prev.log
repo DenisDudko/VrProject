@@ -1,0 +1,728 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 14972)
+VBCSCompiler prewarm took 13.95 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.1f1 (7efac9f6c10e) revision 8321737'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13ddu" at "2026-12-04T02:30:38.1351972Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 16303 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-04T02:30:38Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4876, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              ceb0efebae8f41d582b0d5632fed9385
+  Correlation Id:          9502575b509362dd633782b08eba6a82
+  External correlation Id: 1801053177856371093
+  Machine Id:              UrSjSURf/xa940DXHGT8j3YKlR4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-13ddu" (connect: 0.00s, validation: 0.00s, handshake: 0.15s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13ddu-notifications" at "2026-12-04T02:30:38.2860078Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token dPpHdHbBrk...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5773827024156-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.16s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Unity.exe
+-projectpath
+C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-13ddu
+-hubSessionId
+8f04eb1d-2e7a-4f5b-90f2-acb2ca881c37
+-accessToken
+dPpHdHbBrkuUwpPDkWoVxOjuDFCnZrIIUjPDf__UuJU005f
+Successfully changed project path to: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2
+C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [27728]  Target information:
+
+Player connection [27728]  * "[IP] 192.168.0.8 [Port] 55504 [Flags] 2 [Guid] 2148754504 [EditorId] 2148754504 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MAQPIET) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27728] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27728] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-27948" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 31389702dadac7c3710c405aef3960b9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2Serialized file "ProjectSettings/DynamicsManager.asset" contains a PhysicsManager object at version 11, below the supported minimum (13). Open and re-save the file to upgrade.
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Unity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 3.03 ms, found 0 plugins.
+Initialize engine version: 6000.6.1f1 (7efac9f6c10e)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2/Assets
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3070 (ID=0x2484)
+    Vendor:   NVIDIA
+    VRAM:     8018 MB
+    Driver:   32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56948
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.005869 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.596 seconds
+Domain Reload Profiling: 4025ms
+	BeginReloadAssembly (163ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (136ms)
+	initialDomainReloadingComplete (104ms)
+	LoadAllAssembliesAndSetupDomain (1018ms)
+		LoadAssemblies (148ms)
+		TypeCache.Refresh (894ms)
+			TypeCache.ScanAssembly (614ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2598ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (96ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (119ms)
+			ProcessInitializeOnLoadMethodAttributes (1402ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 68 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.14 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.ai.navigation@134dd6a3b97b)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.visualstudio@2.0.27 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.ide.visualstudio@dc1ddd4f09b6)
+    com.unity.probuilder@6.1.2 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.probuilder@8be9724b2335)
+    com.unity.xr.interaction.toolkit@3.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.interaction.toolkit@c7557c6c9ee4)
+    com.unity.xr.management@4.7.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.management@2ad85c7dd480)
+    com.unity.xr.mock-hmd@1.5.0-exp.3 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.mock-hmd@1ea35c8fc657)
+    com.unity.xr.oculus@4.5.5 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.oculus@bd9286b5058f)
+    com.unity.xr.openxr@1.18.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.xr.core-utils@2.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.core-utils@a8b900321199)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.searcher@4.9.5 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.multiplayer.center@2.0.1 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.multiplayer.center@549886182930)
+    com.unity.test-framework@1.8.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.test-framework@7a3849e09bd0)
+    com.unity.timeline@6.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.timeline@c56d56b0070b)
+    com.unity.ugui@2.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.ugui@fa62679cc16a)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.mathematics@1.4.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.render-pipelines.core@2d66c71e606e)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.shadergraph@7e60a14be593)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
+  Embedded packages:
+    com.unity.render-pipelines.universal@file:C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Packages\com.unity.render-pipelines.universal (location: C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Packages\com.unity.render-pipelines.universal)
+[Package Manager] com.unity.xr.oculus is deprecated: This package is no longer supported on this editor version.
+[Subsystems] Looking for new subsystems at path C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.mock-hmd@1ea35c8fc657
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.mock-hmd@1ea35c8fc657/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2/Assets
+[Subsystems] Discovering subsystems at path C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.mock-hmd@1ea35c8fc657
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.mock-hmd@1ea35c8fc657/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.mock-hmd@1ea35c8fc657/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.mock-hmd@1ea35c8fc657/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.mock-hmd@1ea35c8fc657/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] Discovering subsystems at path C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.oculus@bd9286b5058f
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.oculus@bd9286b5058f/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.oculus@bd9286b5058f/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.oculus@bd9286b5058f/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.oculus@bd9286b5058f/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] Discovering subsystems at path C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Package Manager] Done registering packages in 0.04 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s657ms
+[1039/1364  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.63 seconds), 1 items updated, 1364 evaluated
+AssetDatabase: script compilation time: 1.587758s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 10.91 ms, found 13 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 12.79 ms, found 13 plugins.
+[XR] OculusXRPlugin: registering subsystems
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus display
+[XR] Oculus Input lifecycle provider registered.
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus input
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus display
+[XR] OVRP version 1.92.0
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Modern Room
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.539 seconds
+Domain Reload Profiling: 2968ms
+	BeginReloadAssembly (423ms)
+		DisableScriptedObjects (36ms)
+		CreateAndSetChildDomain (171ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (880ms)
+		LoadAssemblies (457ms)
+		TypeCache.Refresh (214ms)
+			TypeCache.ScanAssembly (198ms)
+		AnalyzeDomain (133ms)
+			BuildScriptInfoCaches (118ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1540ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			BeforeProcessingInitializeOnLoad (144ms)
+			ProcessInitializeOnLoadAttributes (597ms)
+			ProcessInitializeOnLoadMethodAttributes (216ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Starting new worker id: 0 with log in C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=585e31b2587b5044292d9450abf7f9d7): Total: 6.131 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2780 ms
+		Asset DB Callback time: managed=60 ms, native=55 ms
+		Scripting: domain reloads=1, domain reload time=1533 ms, compile time=1591 ms, other=110 ms
+		Project Asset Count: scripts=1830, non-scripts=4191
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 58.431ms
+	ApplyChangesToAssetFolders: 0.907ms
+	Scan: 154.950ms
+	Collect global state as custom dependencies: 35.939ms
+	CategorizeScriptCompilationAssets: 560.511ms
+	ProcessAssetsWithTransientArtifactChanges: 99.715ms
+	CategorizeAssets: 89.757ms
+	CompileScripts: 1590.756ms
+	ImportOutOfDateAssets: 1592.870ms (1575.184ms without children)
+		ReloadNativeAssets: 0.082ms
+		UnloadImportedAssets: 5.880ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.043ms
+		ImportSchedulerStart: 9.673ms
+	PostProcessAllAssets: 60.848ms
+		MonoPostProcessAllAssets: 60.712ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.689ms
+			SyncVS.PostprocessSyncProject 13.109ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.532ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.058ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.001ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.893ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.757ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.359ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.351ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.307ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.225ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.208ms
+	UnloadStreamsBegin: 2.445ms
+	PersistCurrentRevisions: 0.293ms
+	GenerateScriptTypeHashes: 7.185ms
+	GenerateScriptTypeSerializationHashes: 11.704ms
+	Untracked: 1855.670ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 3.962ms
+Initializing Unity extensions:
+Worker ready: AssetImportWorkerHW0 0
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MiniMarketVR.unity'
+	Deserialize:            49.322 ms
+	Integration:            177.906 ms
+	Integration of assets:  0.073 ms
+	Thread Wait Time:       0.040 ms
+	Total Operation Time:   227.341 ms
+Unloading 6657 unused Assets / (9.7 MB). Loaded Objects now: 17176.
+Memory consumption went from 471.7 MB to 462.1 MB.
+Total: 16.693300 ms (FindLiveObjects: 1.791200 ms CreateObjectMapping: 1.515000 ms MarkObjects: 7.118000 ms  DeleteObjects: 5.899000 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/13ddu/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 19.455 seconds
+	Project init time: 				13.853 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.202 seconds
+		Asset Database init time: 		0.452 seconds
+		Global illumination init time: 	0.021 seconds
+		Assemblies load time: 			4.113 seconds
+		Unity extensions init time: 	0.023 seconds
+		Asset Database refresh time: 	6.131 seconds
+	Scene opening time: 			5.371 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796351457563,"processId":27948,"projectLoad":19.4548774,"projectInit":13.8527752,"templateInit":0.0,"packageManagerInit":0.2021853,"assetDatabaseInit":0.452284,"globalIlluminationInit":0.020554,"assembliesLoad":4.1129671,"unityExtensionsInit":0.0228661,"assetDatabaseRefresh":6.1312343,"sceneOpening":5.3705276}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796351457563,"processId":27948,"editorVersion":"6000.6.1f1 (7efac9f6c10e)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '12d7e81c2a469ba06654e5ab79075e06') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=26387293ea7fd2d86479055f79935e81 StaticDependenciesID=198af929702ed6860b2774e88f880217 
+Refreshing native plugins compatible for Editor in 10.43 ms, found 13 plugins.
+Asset Pipeline Refresh (id=3a4ca81c13ab39349835690fa7f6b47d): Total: 0.271 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Request Asset Garbage Collect because used heap size increased from 461.9 MB to 0.72 GB, exceeding the threshold of 256.0 MB.
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Created GICache directory at C:/Users/13ddu/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.028s, timestamps: [20.753 - 20.781]
+Unloading 78 unused Assets / (16.8 MB). Loaded Objects now: 18329.
+Memory consumption went from 0.71 GB to 0.70 GB.
+Total: 20.173600 ms (FindLiveObjects: 1.585800 ms CreateObjectMapping: 0.777100 ms MarkObjects: 14.048100 ms  DeleteObjects: 3.391100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "dPpHdHbB"... (expires: 2026-12-04T03:51:23Z)
+[Licensing::Client] Successfully resolved entitlement details
+Android Extension - Scanning For ADB Devices 2235 ms
+Android Extension - Scanning For ADB Devices 154 ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 154 ms
+Android Extension - Scanning For ADB Devices 155 ms
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=185cac7ccd7e7204c8a08b22735ef069): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Starting new worker id: 1 with log in C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 682ead7a0f4c30b4cb45d763022d1dd9 - Path: Assets/Scenes/MiniMarketVR.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e026f4803c15ae89011618c68d39272d') in 0.0894888 seconds
+[Worker0] Imported GUID: 7087f46c987b96a47b5ad43af507f59b - Path: Assets/Scripts/Product.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '79cf0a5a1dbd6625c2ee22a88649229b') in 0.0361993 seconds
+Worker ready: AssetImportWorkerHW1 1
+Asset Pipeline Refresh (id=f5dfdbb14d676e34097dfdae9ad184f1): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=5936df6829744b647890c5e68b320f6b): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=fdfc4478a70ddfc48b2824b74157ddd7): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 682ead7a0f4c30b4cb45d763022d1dd9 - Path: Assets/Scenes/MiniMarketVR.unity' with importer (DefaultImporter)
+Imported 'GUID: 682ead7a0f4c30b4cb45d763022d1dd9' -> (Import Result ID: '4a5c5fcad1ef48f52380c4bd19618e52') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c4fd4d9012f2213f968298152f7118e3 DependenciesID=17a2c14e6574994b58fca6cf5d4f55c9 StaticDependenciesID=98ab123068d2fd3363e7751bf4835855 
+Refreshing native plugins compatible for Editor in 12.79 ms, found 13 plugins.
+Asset Pipeline Refresh (id=3e78943e4a786f44598303ecb4148d49): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 682ead7a0f4c30b4cb45d763022d1dd9 - Path: Assets/Scenes/MiniMarketVR.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '131ddba77492b09da98052746de95115') in 0.0188601 seconds
+Opening scene 'Assets/Scenes/Denis Room V2.unity'
+Unloading 49 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Denis Room V2.unity'
+	Deserialize:            37.344 ms
+	Integration:            134.654 ms
+	Integration of assets:  0.972 ms
+	Thread Wait Time:       0.045 ms
+	Total Operation Time:   173.015 ms
+Unloading 8558 unused Assets / (30.5 MB). Loaded Objects now: 11819.
+Memory consumption went from 0.81 GB to 0.78 GB.
+Total: 27.187300 ms (FindLiveObjects: 2.249600 ms CreateObjectMapping: 1.086900 ms MarkObjects: 16.879600 ms  DeleteObjects: 6.566200 ms)
+
+[Worker0] Imported GUID: 682ead7a0f4c30b4cb45d763022d1dd9 - Path: Assets/Scenes/MiniMarketVR.unity - Importer: PreviewImporter -> (ImportResultId: '5742cd0a5e082169ec4b64f19e25178d') in 0.0141629 seconds
+Opening scene 'Assets/Scenes/MiniMarketVR.unity'
+Unloading 113 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MiniMarketVR.unity'
+	Deserialize:            9.706 ms
+	Integration:            76.809 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.047 ms
+	Total Operation Time:   86.564 ms
+Unloading 709 unused Assets / (6.3 MB). Loaded Objects now: 18759.
+Memory consumption went from 0.78 GB to 0.77 GB.
+Total: 21.835300 ms (FindLiveObjects: 1.871900 ms CreateObjectMapping: 0.898600 ms MarkObjects: 17.688700 ms  DeleteObjects: 0.992000 ms)
+
+Importing 'GUID: 10c3318673a724748a157a1f09279b4e - Path: Assets/Materials/New Render Texture.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 10c3318673a724748a157a1f09279b4e' -> (Import Result ID: 'ac718797356f59c361b712302a5467de') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=40304cf539025ddf3d51dbf56088444b DependenciesID=4fdf2e86a85f70807f58abeada9c76b4 StaticDependenciesID=afc0ad1aaaee262be9ad75d147ec2b18 
+Importing 'GUID: 5c66ef5a44f9143fea4b30a1fabe8fbb - Path: Assets/_Course Library/Source Files/Textures/Mirror_Texture_Black.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 5c66ef5a44f9143fea4b30a1fabe8fbb' -> (Import Result ID: '79c031396a6a4814fe29f0ed1ac90649') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=80a22273ee67af056bed286ba117bcee DependenciesID=5c0b43b8a2b29c7f7fcd29ae2ffb11b7 StaticDependenciesID=b9939b8ef69abd6de05dd53e835173ef 
+Refreshing native plugins compatible for Editor in 10.77 ms, found 13 plugins.
+Asset Pipeline Refresh (id=c60389351923e8b4c9e2a1852f10bbea): Total: 0.061 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 11.54 ms, found 13 plugins.
+
+Asset Pipeline Refresh (id=a6ff77869f1de4440994c86901e8f76e): Total: 0.375 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=149 ms
+		Asset DB Callback time: managed=208 ms, native=16 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1830, non-scripts=4191
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.101ms
+	Scan: 16.468ms
+	Collect global state as custom dependencies: 0.475ms
+	ProcessAssetsWithTransientArtifactChanges: 0.153ms
+	CategorizeAssets: 25.323ms
+	CompileScripts: 0.634ms
+	ImportOutOfDateAssets: 2.107ms (0.399ms without children)
+		ReloadNativeAssets: 0.068ms
+		UnloadImportedAssets: 0.191ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.751ms
+		ImportSchedulerStart: 0.694ms
+	PostProcessAllAssets: 207.657ms
+		XRBuildSystem.XRAssetImported 3.682ms
+		VersionControlSettings.HiddenFilePostprocess 0.057ms
+		MonoPostProcessAllAssets: 203.306ms
+			SyncVS.PostprocessSyncProject 201.479ms
+			AssetChangedListener.OnPostprocessAllAssets 0.723ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.587ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.090ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.058ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 16.838ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.377ms
+	UnloadStreamsBegin: 0.074ms
+	PersistCurrentRevisions: 0.218ms
+	Untracked: 104.139ms
+
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2
+ExitCode: 4 Duration: 0s374ms
+[1039/1364  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.34 seconds), 1 items updated, 1364 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2
+[Worker0] Imported GUID: f4e02db9e73a3ac4ebc668379a4fddb1 - Path: Assets/Scripts/TillScanner.cs - Importer: PreviewImporter -> (ImportResultId: '1d5f82e3dbf4cceee7ac14c534164c37') in 0.0202726 seconds
+[Worker0] Imported GUID: f4e02db9e73a3ac4ebc668379a4fddb1 - Path: Assets/Scripts/TillScanner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6fed6cca23173eef2b89142500dc2929') in 0.026779 seconds
+ExitCode: 0 Duration: 3s409ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/13ddu/OneDrive/Desktop/MiniMarketVR/VR Room Denis V2
+ExitCode: 0 Duration: 5s602ms
+Finished compiling graph: 1368 nodes, 29132 flattened edges (24020 ToBuild, 220 ToUse), maximum node priority 1591
+[ 717/1364  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[1038/1364  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1360/1364  4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\_Course Library\Scripts\Controls\XRButton.cs(134,26): warning CS0672: Member 'XRButton.IsSelectableBy(XRBaseInteractor)' overrides obsolete member 'XRBaseInteractable.IsSelectableBy(XRBaseInteractor)'. Add the Obsolete attribute to 'XRButton.IsSelectableBy(XRBaseInteractor)'.
+
+Assets\_Course Library\Scripts\Actions\VibrateController.cs(12,13): warning CS0618: 'XRController' is obsolete: 'XRController has been deprecated in version 3.0.0. Its functionality has been distributed into different components.'
+
+Assets\_Course Library\Scripts\Actions\LookAtPlayer.cs(25,24): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\_Course Library\Scripts\Actions\VibrateController.cs(16,35): warning CS0618: 'XRController' is obsolete: 'XRController has been deprecated in version 3.0.0. Its functionality has been distributed into different components.'
+
+Assets\_Course Library\Scripts\Testing\TeleportAnchorWithFade.cs(12,22): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\_Course Library\Scripts\Testing\TeleportAreaWithFade.cs(12,22): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+[1361/1364  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 159 defines and 380 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1362/1364  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1363/1364  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (5.58 seconds), 6 items updated, 1364 evaluated
+Assets\_Course Library\Scripts\Controls\XRButton.cs(134,26): warning CS0672: Member 'XRButton.IsSelectableBy(XRBaseInteractor)' overrides obsolete member 'XRBaseInteractable.IsSelectableBy(XRBaseInteractor)'. Add the Obsolete attribute to 'XRButton.IsSelectableBy(XRBaseInteractor)'.
+Assets\_Course Library\Scripts\Actions\VibrateController.cs(12,13): warning CS0618: 'XRController' is obsolete: 'XRController has been deprecated in version 3.0.0. Its functionality has been distributed into different components.'
+Assets\_Course Library\Scripts\Actions\LookAtPlayer.cs(25,24): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\_Course Library\Scripts\Actions\VibrateController.cs(16,35): warning CS0618: 'XRController' is obsolete: 'XRController has been deprecated in version 3.0.0. Its functionality has been distributed into different components.'
+Assets\_Course Library\Scripts\Testing\TeleportAnchorWithFade.cs(12,22): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\_Course Library\Scripts\Testing\TeleportAreaWithFade.cs(12,22): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Begin MonoManager ReloadAssembly
+Total cache size 268306756
+Refreshing native plugins compatible for Editor in 13.49 ms, found 13 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Refreshing native plugins compatible for Editor in 13.91 ms, found 13 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.385 seconds
+Domain Reload Profiling: 5004ms
+	BeginReloadAssembly (964ms)
+		DisableScriptedObjects (268ms)
+		CreateAndSetChildDomain (359ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (524ms)
+		LoadAssemblies (195ms)
+		TypeCache.Refresh (15ms)
+		AnalyzeDomain (235ms)
+			BuildScriptInfoCaches (207ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (3386ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (258ms)
+			ProcessInitializeOnLoadAttributes (659ms)
+			ProcessInitializeOnLoadMethodAttributes (194ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (1553ms)
+Refreshing native plugins compatible for Editor in 16.47 ms, found 13 plugins.
+
+Asset Pipeline Refresh (id=c84cea926dc9a074fa55f43787ecd05a): Total: 5.710 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3609 ms
+		Asset DB Callback time: managed=233 ms, native=117 ms
+		Scripting: domain reloads=1, domain reload time=1748 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1830, non-scripts=4191
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 4.198ms
+	ApplyChangesToAssetFolders: 0.358ms
+	Collect global state as custom dependencies: 5.694ms
+	ProcessAssetsWithTransientArtifactChanges: 4.694ms
+	CategorizeAssets: 107.467ms
+	CompileScripts: 1.120ms
+	ImportOutOfDateAssets: 3417.065ms (3410.084ms without children)
+		CollectScriptTypesHashes: 3.828ms
+		ReloadNativeAssets: 2.693ms
+		UnloadImportedAssets: 2.344ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.423ms
+		ImportSchedulerStart: 0.473ms
+	PostProcessAllAssets: 238.217ms
+		XRBuildSystem.XRAssetImported 4.428ms
+		MonoPostProcessAllAssets: 233.164ms
+			AssetCallbacks.OnPostprocessAllAssets 124.508ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 25.850ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 15.089ms
+			SyncVS.PostprocessSyncProject 14.788ms
+			AssetChangedListener.OnPostprocessAllAssets 9.059ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.937ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.092ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.982ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.308ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.238ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.435ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.148ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.080ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.871ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.800ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.662ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.578ms
+			PostProcessor.OnPostprocessAllAssets 0.510ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.495ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.461ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.443ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.425ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.414ms
+			AssetEvents.OnPostprocessAllAssets 0.363ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.342ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.313ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.270ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.249ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.239ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.226ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.222ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.212ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.173ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.146ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.089ms
+	PostAssetChangesProfiler: 111.787ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.367ms
+	PersistCurrentRevisions: 0.418ms
+	GenerateScriptTypeHashes: 11.302ms
+	GenerateScriptTypeSerializationHashes: 18.688ms
+	Untracked: 1796.904ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker1] Imported GUID: f4e02db9e73a3ac4ebc668379a4fddb1 - Path: Assets/Scripts/TillScanner.cs - Importer: PreviewImporter -> (ImportResultId: '9b69595a4e6df0508987e053e7932866') in 0.0321426 seconds
+Asset Pipeline Refresh (id=120356aaaf177a44daab4170533ed925): Total: 0.022 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 66918; Successful remaps: 23282
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout C:\Users\13ddu\OneDrive\Desktop\MiniMarketVR\VR Room Denis V2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/13ddu/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+FontEngine: Invalid font face handle.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.TextCore.LowLevel.FontEngine:GetFaceInfo (UnityEngine.TextCore.LowLevel.FontFaceHandle)
+TMPro.TMP_FontAsset:ReadFontAssetDefinition () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs:845)
+TMPro.TMP_FontAsset:OnValidate () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs:784)
+UnityEditor.AssetDatabase:LoadAssetAtPath (string,System.Type)
+UnityEditor.AssetDatabase:LoadAssetAtPath<TMPro.TMP_FontAsset> (string)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Editor/TMP/TMP_EditorResourceManager.cs:32)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+
+[./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs line 845]
+
+Font Asset [Lora-Regular SDF] Units Per EM set to 0. Please commit the newly serialized value.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.TMP_FontAsset:ReadFontAssetDefinition () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs:846)
+TMPro.TMP_FontAsset:OnValidate () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs:784)
+UnityEditor.AssetDatabase:LoadAssetAtPath (string,System.Type)
+UnityEditor.AssetDatabase:LoadAssetAtPath<TMPro.TMP_FontAsset> (string)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Editor/TMP/TMP_EditorResourceManager.cs:32)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@fa62679cc16a/Runtime/TMP/TMP_FontAsset.cs Line: 846)
+
+Killing ADB server in 0.0535479 seconds.
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '12d7e81c2a469ba06654e5ab79075e06') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=26387293ea7fd2d86479055f79935e81 StaticDependenciesID=198af929702ed6860b2774e88f880217 
+Refreshing native plugins compatible for Editor in 11.13 ms, found 13 plugins.
+Asset Pipeline Refresh (id=097dab212c54f4c49a3724f58a9fcf4a): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-13ddu-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-13ddu channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000005DE8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000006E0C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005DE8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000006E0C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4092
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796354551470,"processId":27948,"allocatedMemory":22416697,"memoryLabels":[{"Default":226729},{"Permanent":15516},{"NewDelete":77769},{"Thread":4197984},{"Manager":821533},{"VertexData":8},{"Geometry":816},{"Shader":858891},{"Material":68},{"TextureCache":456},{"GfxDevice":55968},{"Animation":128360},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":26176},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1597416},{"BaseObject":49296},{"Resource":1252},{"Renderer":2376},{"Transform":4685},{"File":84807},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":1396705},{"StaticString":3808},{"Utility":2674970},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":215666},{"ScriptManager":18960},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":8592},{"WebRequest":5550},{"VR":50082},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":1872},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":269734},{"EditorUtility":175727},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8901903},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}

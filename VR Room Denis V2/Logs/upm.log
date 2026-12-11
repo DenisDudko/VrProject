@@ -1,0 +1,59 @@
+[2026-12-11T03:41:49.336Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.1f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 6732 --ipc-path Unity-Upm-6732 -l 2 --log-file 'C:\\Users\\13ddu\\OneDrive\\Desktop\\MiniMarketVR\\VR Room Denis V2/Logs/upm.log'
+[2026-12-11T03:41:49.398Z][INFO] IPC server started (IPC path=Unity-Upm-6732).
+[2026-12-11T03:41:49.399Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-6732.
+[2026-12-11T03:42:01.201Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:01.830Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T03:42:01.874Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:02.141Z][INFO] config:project:get-registries --> 200 (311 ms)
+[2026-12-11T03:42:02.504Z][INFO] project:list-packages --> 200 (1303 ms)
+[2026-12-11T03:42:02.805Z][INFO] project:list-packages --> 200 (931 ms)
+[2026-12-11T03:42:45.306Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:45.361Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:45.649Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:45.756Z][INFO] project:list-packages --> 200 (450 ms)
+[2026-12-11T03:42:45.839Z][INFO] project:list-packages --> 200 (478 ms)
+[2026-12-11T03:42:45.992Z][INFO] project:list-packages --> 200 (342 ms)
+[2026-12-11T03:42:46.253Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T03:42:46.258Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-12-11T03:42:46.359Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-11T03:42:46.373Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:47.494Z][INFO] packages:get-all-packageinfo --> 200 (1135 ms)
+[2026-12-11T03:42:47.766Z][INFO] project:list-packages --> 200 (1393 ms)
+[2026-12-11T03:42:55.742Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:42:55.970Z][INFO] project:list-packages --> 200 (228 ms)
+[2026-12-11T03:43:00.477Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:43:00.700Z][INFO] project:list-packages --> 200 (223 ms)
+[2026-12-11T03:43:01.573Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T03:43:01.873Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com'
+[2026-12-11T03:43:02.604Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 730ms)
+[2026-12-11T03:43:04.358Z][INFO] project:list-packages --> 200 (2785 ms)
+[2026-12-11T04:26:56.188Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:26:56.378Z][INFO] project:list-packages --> 200 (190 ms)
+[2026-12-11T04:26:56.545Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:26:56.725Z][INFO] project:list-packages --> 200 (180 ms)
+[2026-12-11T04:26:56.842Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-11T04:26:56.848Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-12-11T04:26:58.397Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-11T04:26:58.411Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:26:58.938Z][INFO] packages:get-all-packageinfo --> 200 (541 ms)
+[2026-12-11T04:26:59.067Z][INFO] project:list-packages --> 200 (656 ms)
+[2026-12-11T04:26:59.215Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-11T04:26:59.390Z][INFO] project:list-packages --> 200 (175 ms)

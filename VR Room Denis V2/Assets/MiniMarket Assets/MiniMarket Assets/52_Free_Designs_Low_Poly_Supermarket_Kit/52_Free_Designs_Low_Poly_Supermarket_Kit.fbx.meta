@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: da2fea4f7fc3fdc4f989837987bdc575
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_bread
+    second: {fileID: 2100000, guid: ae6d91304b1e97747b9888712bbd7f32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_bread.001
+    second: {fileID: 2100000, guid: 154ebbd2cd51c0644a1ce64d74ddd78e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_chocolate
+    second: {fileID: 2100000, guid: 7290b8399f636744581e23ee55a21344, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_chocolate.001
+    second: {fileID: 2100000, guid: be0582a9479dfe549a1936a187f425ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_coral
+    second: {fileID: 2100000, guid: 9ca1c9547ea64ae4c8f1aa88490731bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_cream
+    second: {fileID: 2100000, guid: fd31fd01d636b854793d0c96d7e7d13a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_cream.001
+    second: {fileID: 2100000, guid: 0e48eb9db0b8d6e41a3f00b7d001b7bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_crust
+    second: {fileID: 2100000, guid: 6c287522986b5794384f51a2c7007eb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_crust.001
+    second: {fileID: 2100000, guid: eb8805ca1329202448be33f57d772eb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_dark
+    second: {fileID: 2100000, guid: baaaa5b018a89d84bace46b9edd98ad5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_dark.001
+    second: {fileID: 2100000, guid: 1ec80f4d54c1061419565390f7e43e31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_dough
+    second: {fileID: 2100000, guid: 86cd551ad05360547913e532cc995f0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_gold
+    second: {fileID: 2100000, guid: 7385e248c0812e04db8617249fe14160, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_gold.001
+    second: {fileID: 2100000, guid: 331273174b1e64748b2f913f59e81f12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_green
+    second: {fileID: 2100000, guid: 1e4e02623340e3e418beeae28eb0ec0d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_green.001
+    second: {fileID: 2100000, guid: 82480ee8125c1f94084929d13b4e8c5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_kraft
+    second: {fileID: 2100000, guid: 6a6875a59b0686b4a8334f208c6a781b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_leaf
+    second: {fileID: 2100000, guid: 2f8d4cede3e4fbc4db91d99de6c6f361, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_leaf.001
+    second: {fileID: 2100000, guid: a4891af83c6c38a4b9ed66613c3fbc2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_lime
+    second: {fileID: 2100000, guid: 4679c1b2140ff6a489e89aabf171fa0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_oak
+    second: {fileID: 2100000, guid: 9209f1ddf0e685044ae6c6bb3ad58036, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_oak.001
+    second: {fileID: 2100000, guid: ecdaf7026c0f9c840901d123bd8c4afb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_orange
+    second: {fileID: 2100000, guid: b1fdce4293bab1449a712c04f3b3bd6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_pink
+    second: {fileID: 2100000, guid: db9b9a7fa6fa2ec40a35f078f107e068, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_pink.001
+    second: {fileID: 2100000, guid: 9140060c7d2c2f348a783196a65fbe44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_purple
+    second: {fileID: 2100000, guid: c13e81e4ff1ea944abbfda886d522824, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_red
+    second: {fileID: 2100000, guid: 0708d5326e1345c43b33eb39d615f43b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_rubber
+    second: {fileID: 2100000, guid: 1659bc3e3aad0634080e2e8a42ca47dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_rubber.001
+    second: {fileID: 2100000, guid: 0182487c106f7834c8762d6a3e6e2676, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_screen
+    second: {fileID: 2100000, guid: e88e2aa52f304834fb1c25688343d57d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_smoked_glass
+    second: {fileID: 2100000, guid: 248d233b6bb0822448588fc29a51ad1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_steel
+    second: {fileID: 2100000, guid: 043a24904099bd244b65b54a37bb375b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_steel.001
+    second: {fileID: 2100000, guid: 694a8dd363564a2448f8a750e32e45a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_teal
+    second: {fileID: 2100000, guid: f85431538cf934b4ebe4fbf909ce91c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_teal.001
+    second: {fileID: 2100000, guid: 9ccc5229c6a104b4bb08145b4ef1ee46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_white
+    second: {fileID: 2100000, guid: 1d311ef3d32b50d42a884835a523b506, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_wood
+    second: {fileID: 2100000, guid: 1aa9e3d4c6bdd9940adb672fa3e63cfe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Market_yellow
+    second: {fileID: 2100000, guid: 5214151bd8d117e4d977f628fcde9bbd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Runtime_PBR_Opacity_0.24
+    second: {fileID: 2100000, guid: 7a86be509661e5f4691ddb38d4eecbf4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Runtime_PBR_Opacity_0.5
+    second: {fileID: 2100000, guid: f2b371ea9c71edd4592d428f0be33c49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Runtime_PBR_Opacity_0.8
+    second: {fileID: 2100000, guid: 804f3999ca3b9bf4090dee4b4fea89ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Runtime_PBR_Opaque
+    second: {fileID: 2100000, guid: 8d70519d189736e468709d4ee72c940b, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: channel_000
+    second: {fileID: 2800000, guid: 2869367b4596d8b4bad7c14d0794fb36, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: channel_001
+    second: {fileID: 2800000, guid: 683c05fa976d0ca458962c73776b5a30, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: image_000
+    second: {fileID: 2800000, guid: c7ab0c5d27fee7d40ba1490e0033262b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: image_002
+    second: {fileID: 2800000, guid: 93ef741600fbadc40b1b875b90979768, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: image_003
+    second: {fileID: 2800000, guid: 86791e2dc5bbc21468196d2e8d16d2c6, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
